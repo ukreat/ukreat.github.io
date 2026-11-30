@@ -1,0 +1,11 @@
+---
+title: "Cardio-kidney-metabolic"
+---
+
+|||
+|-|-|
+|![](images/output/porras-2026-j_am_heart_assoc.jpg){.lightbox}|[**Longitudinal Echocardiographic Parameters of Diastolic Dysfunction Are Influenced by Kidney Function: A Study in Routine Clinical Practice**]{style="font-size: 95%;"} <br> [We assessed the relationship between left ventricular diastolic dysfunction and chronic kidney disease over time. Lower kidney function was consistently associated with a more adverse diastolic echocardiographic phenotype, established at initial clinical assessment and without measurable further divergence. More [here](https://doi.org/10.1161/jaha.125.046252)]{style="font-size: 85%;"} <br> [CKM]{class="ckm"} |
+
+: {tbl-colwidths="[20,80]"}
+
+

@@ -42,9 +42,17 @@ website:
       style: "floating"
       contents:
         - "highlights.qmd" 
-        - "publications.qmd"
-        - "other_media.qmd"
         - "theses.qmd"
+        - section: "Academic publications"
+          contents:
+          - aki-publications.qmd
+          - ckd-publications.qmd
+          - dial-publications.qmd
+          - ktx-publications.qmd
+          - ckm-publications.qmd
+          - eco-publications.qmd
+          - methods-publications.qmd
+        - "other_media.qmd"
 
 format:
   html:

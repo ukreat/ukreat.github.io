@@ -1,0 +1,11 @@
+---
+title: "Acute kidney injury"
+---
+
+|||
+|-|-|
+|![](images/output/veltkamp-2026-clin_kidney_j.jpg){.lightbox}|[**Long-term risks of major adverse cardiovascular events after acute kidney injury: a systematic review and meta-analysis**]{style="font-size: 95%;"} <br> [By studying 54 studies that together comprised 1,261,090 individuals, we showed that the relative risk of cardiovascular events after acute kidney injury is severely elevated. Elevated risks remained across AKI stages and duration. More [here](https://doi.org/10.1093/ckj/sfag145)]{style="font-size: 85%;"} <br> [AKI]{class="aki"}|
+
+: {tbl-colwidths="[20,80]"}
+
+

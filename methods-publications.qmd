@@ -1,0 +1,13 @@
+---
+title: "Educational/methods"
+toc: true
+---
+
+|||
+|-|-|
+|![](images/output/roos-2026-bmc_nephrol.jpg){.lightbox}|[**Study protocol for a target trial emulation: CHoosing the right diAlysis Modality in clinical PractIce: hemOdiafiltratioN or hemodialysis (CHAMPION)**]{style="font-size: 95%;"} <br> [We describe the protocol for an observational causal study that aims to investigate the effect of haemodiafiltration as compared to haemodialysis on several outcomes. Analytical details are outlined. More [here](https://doi.org/10.1186/s12882-026-05315-z)]{style="font-size: 85%;"} <br> [Dialysis]{class="dialysis"} [Methods]{class="methods"}|
+|![](images/output/janse-2026-int_j_epidemiol.jpg){.lightbox}|[**Why can’t epidemiology be automated (yet)? Perhaps it shouldn’t be**]{style="font-size: 95%;"} <br> [We respond to an article in the *International Journal  of Epidemiology* to highlight the issues associated with Generative AI. More [here](https://doi.org/10.1093/ije/dyag065)]{style="font-size: 85%;"} <br> [Methods]{class="methods"} |
+
+: {tbl-colwidths="[20,80]"}
+
+

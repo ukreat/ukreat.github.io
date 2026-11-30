@@ -1,0 +1,11 @@
+---
+title: "Green kidney care"
+---
+
+|||
+|-|-|
+|![](images/output/liang-2025-environ_pollut.jpg){.lightbox}|[**Associations of residential environmental factors with kidney function in Dutch older adults**]{style="font-size: 95%;"} <br> [We investigated whether air pollution and how walkable a neighborhood is affects the kidney function of older adults in the Netherlands. The results were inconsistent and larger studies with a longer follow-up are needed before we can give a definitive answer. More [here](https://doi.org/10.1016/j.envpol.2026.127917)]{style="font-size: 85%;"} <br> [CKD]{class="ckd"} [Eco]{class="eco"} |
+
+: {tbl-colwidths="[20,80]"}
+
+

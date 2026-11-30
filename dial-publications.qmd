@@ -1,0 +1,12 @@
+---
+title: "Dialysis"
+---
+
+|||
+|-|-|
+|![](images/output/vernooij-2026-cochrane.jpg){.lightbox}|[**Haemodiafiltration, haemofiltration and haemodialysis for adults with kidney failure**]{style="font-size: 95%;"} <br> [We performed a Cochrane review to determine the benefits and harms of convective (HF, HDF, or AFB) versus diffusive (HD) dialysis modalities, or expanded HD (HDx), in preventing all-cause and cardiovascular death, cardiovascular morbidity, fatigue, and vascular access problems in adults with kidney failure. More [here](https://doi.org/10.1002%2F14651858.CD006258.pub3)]{style="font-size: 85%;"} <br> [Dialysis]{class="dialysis"}|
+|![](images/output/roos-2026-bmc_nephrol.jpg){.lightbox}|[**Study protocol for a target trial emulation: CHoosing the right diAlysis Modality in clinical PractIce: hemOdiafiltratioN or hemodialysis (CHAMPION)**]{style="font-size: 95%;"} <br> [We describe the protocol for an observational causal study that aims to investigate the effect of haemodiafiltration as compared to haemodialysis on several outcomes. Analytical details are outlined. More [here](https://doi.org/10.1186/s12882-026-05315-z)]{style="font-size: 85%;"} <br> [Dialysis]{class="dialysis"} [Methods]{class="methods"}|
+
+: {tbl-colwidths="[20,80]"}
+
+

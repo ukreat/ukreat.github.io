@@ -17,6 +17,18 @@
     ]
   },
   {
+    "objectID": "ktx-publications.html",
+    "href": "ktx-publications.html",
+    "title": "Kidney transplantation",
+    "section": "",
+    "text": "Back to top",
+    "crumbs": [
+      "Output",
+      "Academic publications",
+      "Kidney transplantation"
+    ]
+  },
+  {
     "objectID": "theme/style.html",
     "href": "theme/style.html",
     "title": "U-KREAT",
@@ -24,62 +36,69 @@
     "text": "The palette for U-KREAT is as follows:\n\n#EDF6F9\n#557A8B\n#8DCE94\n#2C6633\n#122B15\n\nThe palette can be viewed here.\n\nThe standard font for U-KREAT is Euphemia (or Euphemia UCAS on MacOS).\n\nThe visual design for U-KREAT was developed by Roemer Janse and Ellis Oortwijn.\nBack to resources\n\n\n\n Back to top"
   },
   {
-    "objectID": "laymen.html",
-    "href": "laymen.html",
-    "title": "Voor niet-onderzoekers",
+    "objectID": "ckm-publications.html",
+    "href": "ckm-publications.html",
+    "title": "Cardio-kidney-metabolic",
     "section": "",
-    "text": "Back to top"
-  },
-  {
-    "objectID": "other_media.html",
-    "href": "other_media.html",
-    "title": "Non-academic publications",
-    "section": "",
-    "text": "These publications are either written by the U-KREAT team or written about work of the U-KREAT team\n\n\n\n\n\n\n\n\nLangetermijnsrisico’s van acute nierschade  Acute nierschade treft jaarlijks tienduizenden ziekenhuispatiënten in Nederland. Dit is zeer schadelijk voor het lichaam en kan mogelijk leiden tot onomkeerbare, chronische nierschade (CKD). Tot nu toe werd aangenomen dat een kortdurende AKI (&lt; 3 dagen) weinig blijvende gevolgen had, maar recent onderzoek vtoont aan dat zelfs kortdurende episodes van AKI het risico op CKD verhogen. Meer online\n\n\n\n\n\n\n Back to top",
+    "text": "Longitudinal Echocardiographic Parameters of Diastolic Dysfunction Are Influenced by Kidney Function: A Study in Routine Clinical Practice  We assessed the relationship between left ventricular diastolic dysfunction and chronic kidney disease over time. Lower kidney function was consistently associated with a more adverse diastolic echocardiographic phenotype, established at initial clinical assessment and without measurable further divergence. More here  CKM\n\n\n\n\n\n\n Back to top",
     "crumbs": [
       "Output",
-      "Non-academic publications"
+      "Academic publications",
+      "Cardio-kidney-metabolic"
     ]
   },
   {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
+    "objectID": "highlights.html",
+    "href": "highlights.html",
+    "title": "Highlights",
+    "section": "",
+    "text": "Last updated on: 2026-09-15\nSince its formation in January 2026, the members of U-KREAT have published 6 papers directly related to U-KREAT. These are distributed across years and research lines as follows:\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Output",
+      "Highlights"
+    ]
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Academic publications",
+    "section": "",
+    "text": "Haemodiafiltration, haemofiltration and haemodialysis for adults with kidney failure  We performed a Cochrane review to determine the benefits and harms of convective (HF, HDF, or AFB) versus diffusive (HD) dialysis modalities, or expanded HD (HDx), in preventing all-cause and cardiovascular death, cardiovascular morbidity, fatigue, and vascular access problems in adults with kidney failure. More here  Dialysis\n\n\n\nStudy protocol for a target trial emulation: CHoosing the right diAlysis Modality in clinical PractIce: hemOdiafiltratioN or hemodialysis (CHAMPION)  We describe the protocol for an observational causal study that aims to investigate the effect of haemodiafiltration as compared to haemodialysis on several outcomes. Analytical details are outlined. More here  Dialysis Methods\n\n\n\nWhy can’t epidemiology be automated (yet)? Perhaps it shouldn’t be  We respond to an article in the International Journal of Epidemiology to highlight the issues associated with Generative AI. More here  Methods\n\n\n\nLongitudinal Echocardiographic Parameters of Diastolic Dysfunction Are Influenced by Kidney Function: A Study in Routine Clinical Practice  We assessed the relationship between left ventricular diastolic dysfunction and chronic kidney disease over time. Lower kidney function was consistently associated with a more adverse diastolic echocardiographic phenotype, established at initial clinical assessment and without measurable further divergence. More here  CKM\n\n\n\nLong-term risks of major adverse cardiovascular events after acute kidney injury: a systematic review and meta-analysis  By studying 54 studies that together comprised 1,261,090 individuals, we showed that the relative risk of cardiovascular events after acute kidney injury is severely elevated. Elevated risks remained across AKI stages and duration. More here  AKI\n\n\n\nAssociations of residential environmental factors with kidney function in Dutch older adults  We investigated whether air pollution and how walkable a neighborhood is affects the kidney function of older adults in the Netherlands. The results were inconsistent and larger studies with a longer follow-up are needed before we can give a definitive answer. More here  CKD Eco\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blog/posts/defence_cindy/index.html",
+    "href": "blog/posts/defence_cindy/index.html",
+    "title": "Thesis defence Cindy Porras",
+    "section": "",
+    "text": "Some days at the office stand out more than others, and two weeks ago was definitely one of them. Cindy Porras defended her PhD thesis on the intersection of chronic kidney disease, peripheral arterial disease, and heart failure. The cardiorenal connection creates a loop where heart, blood vessels, and kidney diseases worsen each other through shared risks like hypertension and diabetes. Using real-world data, Cindy investigated how these conditions affect different patients, focusing specifically on sex differences, predictors of worse outcomes, and how patient health changes over time.\nSurviving, and thriving during the process, a PhD trajectory requires more than good science and sharp analytical skills, but also a healthy dose of dedication and perseverance. Cindy brought plenty of that to our daily work. It has been a privilege to supervise her research, and I look forward to seeing where she takes her career next.\nInterested in reading more? You can find her full thesis here\n\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blog/posts/era2026_talks/index.html",
+    "href": "blog/posts/era2026_talks/index.html",
+    "title": "Going to the ERA congress 2026",
+    "section": "",
+    "text": "Hullo!\nGood news; U-KREAT is travelling by train and plane to attend the European Renal Association’s 63rd congress in Glasgow! We’ll not only be catching up with our colleagues, but also hosting several talks. Interested? Check us out in the Research Zone, at the Focussed Orals, and on the Main Stage. Below an overview of the planning:\n\n\n\n\n\n\n\n\n\n\n\n\nDay\nSession\nSession time\nExact time\nLocation\nSpeaker\nTopic\n\n\n\n\nAll days\ne-Posters\n08:00- 18:00\nNA\nResearch Zone\nEllis\nPractice variation in prescribing patterns of cardiorenal medication\n\n\nThursday, June 4th\nDialysis\n08:15- 09:45\n09:03- 09:09\nFocussed Oral Room 10\nSanne\nDoes high-dose hemodiafiltration improve nutritional status compared to high-flux hemodialysis? A post-hoc analysis of the CONVINCE randomized trial\n\n\nThursday, June 4th\nDialysis\n11:15- 12:45\n11:21- 11:27\nFocussed Oral Room 9\nSanne\nSurvival of Dutch patients on dialysis has improved slightly over time\n\n\nThursday, June 4th\nDialysis\n11:15- 12:45\n11:27- 11:33\nFocussed Oral Room 9\nRobin\nSystemic Exposure to Microplastics and Nanoplastics During Hemodialysis: Quantification and Clinical Implication\n\n\nThursday, June 4th\nDialysis\n11:15- 12:45\n12:21- 12:27\nFocussed Oral Room 9\nRoemer\nPredicting health-related quality of life after initiating dialysis: a prediction model development study\n\n\nThursday, June 4th\nAKI & Critical Care Nephrology\n14:45- 15:45\nTBD\nFocussed Oral Room 13\nDenise\nLong-term risk of major adverse cardiac events after acute kidney injury: A systematic review and meta-analysis\n\n\nFriday, June 5th\nAKI & Critical Care Nephrology\n08:15- 09:45\n08:33- 08:39\nFocussed Oral Room 13\nRoemer\nWhat can the patient expect? Development of a prediction model to predict multiple adverse kidney and cardiac outcomes after acute kidney injury\n\n\nFriday, June 5th\nFC14: Smart Dialysis: AI, Data Streams & Beating Intradialytic Hypotension\n08:15- 09:45\n08:57- 09:09\nCarron\nSanne\nCould improved tolerance to ultrafiltration explain the survival benefit of high-dose hemodiafiltration? A post-hoc analysis of the CONVINCE trial\n\n\nFriday, June 5th\nKidney Transplantation\n17:15- 18:15\n17:15- 17:21\nFocussed Oral Room 12\nRobin\nEstablishment of the Utrecht Transplant Cohort: A Dynamic Registry of Kidney Transplant Recipients\n\n\n\nWill we see you there?\nCheers!\nThe U-KREAT team\n…\n\nThis post’s R-trick: %&lt;&gt;%\nWhen programming within the Tidyverse, we often use the pipe operator (%&gt;%) that allows us to write efficient pipelines. To assign the output of that pipeline to some object, we often use the structure\ndata &lt;- data %&gt;% pipeline\n%&gt;% is defined in {magrittr} and imported by the Tidyverse. However, if we import {magrittr}, we also get access to %&lt;&gt;%. This is a useful pipe, as it summarises the above structure:\ndata %&lt;&gt;% pipeline\nIt’s a nice shorthand and looks cool. Happy coding!\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blog/posts/ctc2026/index.html",
+    "href": "blog/posts/ctc2026/index.html",
+    "title": "Coast to Coast challenge 2026",
+    "section": "",
+    "text": "For the past four years, the Dutch Kidney Foundation has organised the Coast-to-Coast challenge: a 24-hour challenge to cycle 500km from Zoutkamp (Groningen, north of the Netherlands) to Zoutelande (Zeeland, south of the Netherlands). Both settlements contain the word salt (Zout) which reflects the campaign’s goal: raise awareness about kidney disease while raising money for research.\nSome members of our team (Roemer, Ellis, Sanne, Robin) represented U-KREAT together with colleagues/friends (Mark, Tjeerd, Roland) in this effort by cycling the challenge in relay. Despite terrible weather conditions, with lots of rainfall, thunderstorms, and stormy headwinds, we made it through.\nBesides strengthening the bonds in our team, we appreciate everyone that contributed financially and otherwise to making this challenge happen and raising further awareness about kidney disease.\n\nUntil next time?\nThe U-KREAT team\n…\n\nThis post’s R-trick: (x)\nIf you have been working in R for a longer time, you have probably started writing your own functions. This is a great way to quickly repeat code snippets without having to copy-paste. Generally, functions are defined as objects (foo &lt;- function(){}), but in some cases, we would prefer shorthand.\nWhen we want to map a snippet of code to multiple instances of a vector/list (e.g. for-loops, lapply, apply, map), but do not want to create a specific function for that purpose, we can instead define that function anonymously: \\(x). The functionality (ha) is the same, it just saves us some time:\nlapply(c(1, 2, 3), \\(x) sqrt(x) + 1)\nHappy coding!\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blog/posts/era2026/index.html",
+    "href": "blog/posts/era2026/index.html",
+    "title": "Coming back from the ERA congress 2026",
+    "section": "",
+    "text": "Hullo again!\nA week ago, we wrapped up the 63rd European Renal Association congres in Glasgow. We look back at a succesful midweek in which we were able to connect with colleagues, held interesting discussions in regards to our research, and were visible from the main stage to the research zone.\nLooking back, we not only shared interesting insights from our work, but also were able to catch up in person with our collaborators and plant the seeds of promising new collaborations.\nAnd of course, we had a lovely caricature drawn: \nCheers!\nThe U-KREAT team\n…\n\nThis post’s R-trick: -&gt;\nOne of the basic operators of R is &lt;-, the object assignment operator. Although not best practice, you can also flexibly use -&gt; instead. This is sometimes helpful if you are working from the console instead of from a script, and want to quickly store some output. Instead of going to the start of the code (or pipeline) and appending the object operator there, you can just keep on writing:\ndata %&gt;% filter(!indicator) -&gt; dat_check\nHappy coding!\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
     "title": "U-KREAT",
     "section": "",
-    "text": "Thesis defence Cindy Porras\n\n\n\nPhD defence\n\n\n\n\n\n\n\n\n\nNov 17, 2026\n\n\nRobin W. M. Vernooij\n\n\n\n\n\n\n\n\n\n\n\n\nCoast to Coast challenge 2026\n\n\n\nTeam activity\n\n\n\n\n\n\n\n\n\nNov 9, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\n\n\n\n\n\n\n\nComing back from the ERA congress 2026\n\n\n\nConference\n\n\n\n\n\n\n\n\n\nJun 16, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\n\n\n\n\n\n\n\nGoing to the ERA congress 2026\n\n\n\nConference\n\nTalks\n\n\n\n\n\n\n\n\n\nMay 7, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\n\n\n\n\n\n\n\nHet promotieonderzoek van Roemer\n\n\n\nIn begrijpbare taal\n\n\n\n\n\n\n\n\n\nMar 31, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\n\n\n\n\n\n\n\nDe nier-data onderzoeksgroep van het UMC Utrecht\n\n\n\nIn begrijpbare taal\n\n\n\n\n\n\n\n\n\nJan 19, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\n\n\n\n\n\n\n\nThe UMC Utrecht NE group: An introduction\n\n\n\nNews\n\n\n\n\n\n\n\n\n\nJan 19, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\nNo matching items\n Back to top"
-  },
-  {
-    "objectID": "blog/posts/welcome/index.html",
-    "href": "blog/posts/welcome/index.html",
-    "title": "The UMC Utrecht NE group: An introduction",
-    "section": "",
-    "text": "Welcome to the blog of the Utrecht Kidney Research & Epidemiological Analyses Team (U-KREAT) at the UMC Utrecht! Here, we will share interesting publications (both from our own group and from other researchers), give updates on conferences we attended, and share posts aimed at laymen (written in understandable Dutch).\nTo kick things off, today, we had our first get together at the Café Creatinine. Although our group has existed for a longer time, this was given shape in an informal manner. Today marks the first occurrence of our biweekly recurring meeting. These meetings will serve not only as a short moment to connect with each other, but also to discuss currently ongoing projects, discuss articles, give talks, host external speakers, etc.\n…\nTo finish off, I’ll append an R trick to each post (until I run out of tricks)\n\nThis post’s R-trick: multicursor\nDid you know you can activate a multicursor in R? This allows you to write the same code on multiple lines simultaneously. Great for if you are writing code in bulk! To activate it, simply hold the Alt/Option key and drag the cursor along the lines that you want the cursor to apply to. On some operating systems, you may need to press the Alt/Option key one more time to activate the cursor. Happy bulk-writing!\nAn example from Stackoverflow \n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "blog/posts/welkom/index.html",
-    "href": "blog/posts/welkom/index.html",
-    "title": "De nier-data onderzoeksgroep van het UMC Utrecht",
-    "section": "",
-    "text": "Welkom op de blog van U-KREAT. Wij zijn de nier-data onderzoeksgroep van het UMC Utrecht. Leuk dat u meeleest.\nHier vindt u informatie over ons team en de projecten waar we mee bezig zijn. We begrijpen dat die Engelse informatie niet altijd makkelijk te begrijpen is, doordat het is geschreven voor andere onderzoekers. Daarom hebben we ook deze blog.\nOp deze blog delen wij interessante informatie in begrijpbaar Nederlands, zoals dit bericht. Dit soort berichten staan onder het kopje ‘In begrijpbare taal’.\n\n\n\n Terug naar boven"
-  },
-  {
-    "objectID": "blog/posts/proefschrift_rjj/index.html",
-    "href": "blog/posts/proefschrift_rjj/index.html",
-    "title": "Het promotieonderzoek van Roemer",
-    "section": "",
-    "text": "Afgelopen januari heeft Roemer zijn proefschrift verdedigd. Hij deed zijn promotieonderzoek over medicatiegebruik bij mensen met een nierziekte. Daarnaast onderzocht hij of het mogelijk was uitkomsten te voorspellen bij mensen met een nierziekte. Bij het proefschrift hoort ook een samenvatting van zijn onderzoek in begrijpelijke taal. Roemer heeft dit lekenpraatje opgenomen zodat u het kunt terugkijken. Dat kan via Vimeo of hieronder:\n\n\nDe afbeelding van deze blogpost is beschikbaar gemaakt door het Mauritshuis, Den Haag\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "e-journals.html",
-    "href": "e-journals.html",
-    "title": "Epidemiology",
-    "section": "",
-    "text": "Last updated: 2026-02-19\n\n\n\nJournal\nAPC cost\nMembership discount\nCovered by UMCU\nAdditonal costs\nMax. word count\nMore\n\n\n\n\nAm J Epidemiol\nUSD 5099\nSER (20%)\n100%\nUSD 95/page + taxes\n4000\nLink\n\n\nAnn Epidemiol\nUSD 3630\nNone\n100%\nNone\n3000\nLink\n\n\nEpidemiol\nUSD 4763\nNone\n100%\nUSD 65/page 5-7; USD 90/page 8+; USD 750 for first colour figure, USD 150/colour figure after\n4000\nLink\n\n\nEur J Epidemiol\nEUR 4590\nNone\n100%\nNone\nNone\nLink\n\n\nInt J Epidemiol\nGBP 3594\nIEA (15%)\n100%\nNone\n3000\nLink\n\n\nJ Clin Epidemiol\nUSD 4370\nNone\n100%\nNone\n3000\nLink\n\n\n\nInstitutions may have deals with publishers to waive the APC cost for individual institutional authors for a certain number of publications (see the Journal Browser). If that number (i.e. the cap) is reached before the end of the year, APC costs are no longer waived. Information on deals and caps for Dutch institutions is available here (Dutch).\n\n\n\n Back to top",
-    "crumbs": [
-      "Resources",
-      "Journals",
-      "Epidemiology"
-    ]
+    "text": "Hi! Welcome to the homepage of the Utrecht Kidney Research & Epidemiological Analyses Team (U-KREAT); the nephroepidemiology research group of the University Medical Center (UMC) Utrecht.\nOur team is diverse in its background and specialties, but all members share the same mission: improving clinical care and outcomes for individuals with chronic kidney disease, those on dialysis, and kidney transplant recipients, using epidemiological methods and big data.\nTo this end, we use advanced epidemiological and data scientific methods, applied to a wide range of large and granular data sources, including randomised controlled trials, cohort studies, electronic health records, and registries.\nWe are located at the UMC Utrecht. Our team is embedded in the Department of Nephrology and Hypertension and in Utrecht Patient Oriented Database (UPOD) of the Central Diagnostics Laboratory.\n\n\n\n\n\nUMC Utrecht\n\n\nThis collaboration gives us access both to direct clinical involvement and to the high-quality research infrastructure of UPOD.\nWant to know more? Check out our currently running projects and previous output.\n\n\n\n Back to top"
   },
   {
     "objectID": "team.html",
@@ -103,33 +122,15 @@
     "text": "Previous members\n\n\n\n\nDenise M.J. Veltkamp\nORCID: 0000-0001-9914-7827\nIn her PhD, Denise focused on long-term outcomes after acute kidney injury, additionally using longitudinal clustering and prediction modelling to gain personalised insights.\n\n\n\n\n\n\nJulia M.T. Colombijn\nORCID: 0000-0002-9022-5937\nJulia her PhD research focused on polypharmacy in individuals with chronic kidney disease and the representation of these people in landmark trials and guideline evidence.\n\n\n\n\n\n\nCindy P. Porras\nORCID: 0000-0001-7692-9164\nCindy performed here thesis with us on sex differences in peripheral arterial disease and the interplay between heart failure and kidney disease.\n\n\n\nPrevious students\n\n\n\n\nRabia Mohammed Mohammed Al-Rabea\nORCID: No ORCID\nRabia is an MD who studied Epidemiology at Utrecht University. He performed his master thesis with us on both the clinical and methodological aspects of clustering techniques for acute kidney injury.\n\n\n\n\n\n\nSam ten Berge\nORCID: No ORCID\nSam was a MSc Epidemiology student at the University of Utrecht. In light of that, she did her thesis with our group on cluster analyses to phenotype patients with chronic kidney disease.\n\n\n\n\n\n\nTanja Rajakumar\nORCID: No ORCID\nAs part of her medical training, Tanja did an internship with Sanne, in which she studied flow in incremental dialysis."
   },
   {
-    "objectID": "d-journals.html",
-    "href": "d-journals.html",
-    "title": "Diabetes",
+    "objectID": "methods-publications.html",
+    "href": "methods-publications.html",
+    "title": "Educational/methods",
     "section": "",
-    "text": "Last updated: [x]\n\n\n\n\n\n\n\n\n\n\n\n\nJournal\nAPC cost\nMembership discount\nCovered by UMCU\nAdditonal costs\nMax. word count\nMore\n\n\n\n\n\nInstitutions may have deals with publishers to waive the APC cost for individual institutional authors for a certain number of publications (see the Journal Browser). If that number (i.e. the cap) is reached before the end of the year, APC costs are no longer waived. Information on deals and caps for Dutch institutions is available here (Dutch).\n\n\n\n Back to top",
-    "crumbs": [
-      "Resources",
-      "Journals",
-      "Diabetes"
-    ]
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "U-KREAT",
-    "section": "",
-    "text": "For inquiries about individual papers, please contact the corresponding author of the respective paper.\nInterested in collaborating? Please contact Robin Vernooij (R.W.M.Vernooij-2@umcutrecht.nl).\nThis website is maintained by Roemer Janse. Any notes on content can be communicated to R.J.Janse-5@umcutrecht.nl.\n\n\nDisclaimer:\n\nAttribution for the portrait placeholder image is Clipart Library\nLogo’s of institutions shown remain property of the respective institution.\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "theses.html",
-    "href": "theses.html",
-    "title": "Academic dissertations",
-    "section": "",
-    "text": "Epidemiology, diagnosis, and prognosis of Peripheral Arterial Disease and Cardio-Renal Syndrome  Evidence from systematic reviews and data from routine clinical practice\nCindy P. Porras - 2026/11/27\n\n\n\n\n\n Back to top",
+    "text": "Study protocol for a target trial emulation: CHoosing the right diAlysis Modality in clinical PractIce: hemOdiafiltratioN or hemodialysis (CHAMPION)  We describe the protocol for an observational causal study that aims to investigate the effect of haemodiafiltration as compared to haemodialysis on several outcomes. Analytical details are outlined. More here  Dialysis Methods\n\n\n\nWhy can’t epidemiology be automated (yet)? Perhaps it shouldn’t be  We respond to an article in the International Journal of Epidemiology to highlight the issues associated with Generative AI. More here  Methods\n\n\n\n\n\n\n Back to top",
     "crumbs": [
       "Output",
-      "Academic dissertations"
+      "Academic publications",
+      "Educational/methods"
     ]
   },
   {
@@ -189,6 +190,60 @@
     "text": "Educational/methods\nWe write several papers on methodology, explaining them to a (relatively) lay audience, providing a just-in-time learning approach to the interpretation of sophisticated epidemiological analyses.\n\nPeople working on this\n\nRoemerRobin\n\n\n\n\n\n\n\nConceptualisation\nMethodology\n\n\n\n\n\n\n\n\n\n\nConceptualisation\nMethodology\n\n\n\n\n\n\n\n\nElaboration on roles\n\n\n\n\n\n\n\nRole\nElaboration\n\n\n\n\nPrincipal investigator\nResearch line lead\n\n\nConceptualisation\nGeneration of overarching ideas and direction\n\n\nMethodology\nSpecification of specific project methodology\n\n\nInvestigation\nAdaptation of methodology to specific project\n\n\nSupervision\nSupervision of PhD-, master-, or bachelorstudents\n\n\nFunding acquisition\nSeeking financial support for overarching research line"
   },
   {
+    "objectID": "ckd-publications.html",
+    "href": "ckd-publications.html",
+    "title": "Chronic kidney disease",
+    "section": "",
+    "text": "Associations of residential environmental factors with kidney function in Dutch older adults  We investigated whether air pollution and how walkable a neighborhood is affects the kidney function of older adults in the Netherlands. The results were inconsistent and larger studies with a longer follow-up are needed before we can give a definitive answer. More here  CKD Eco\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Output",
+      "Academic publications",
+      "Chronic kidney disease"
+    ]
+  },
+  {
+    "objectID": "theses.html",
+    "href": "theses.html",
+    "title": "Academic dissertations",
+    "section": "",
+    "text": "Epidemiology, diagnosis, and prognosis of Peripheral Arterial Disease and Cardio-Renal Syndrome  Evidence from systematic reviews and data from routine clinical practice\nCindy P. Porras - 2026/11/27\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Output",
+      "Academic dissertations"
+    ]
+  },
+  {
+    "objectID": "dial-publications.html",
+    "href": "dial-publications.html",
+    "title": "Dialysis",
+    "section": "",
+    "text": "Haemodiafiltration, haemofiltration and haemodialysis for adults with kidney failure  We performed a Cochrane review to determine the benefits and harms of convective (HF, HDF, or AFB) versus diffusive (HD) dialysis modalities, or expanded HD (HDx), in preventing all-cause and cardiovascular death, cardiovascular morbidity, fatigue, and vascular access problems in adults with kidney failure. More here  Dialysis\n\n\n\nStudy protocol for a target trial emulation: CHoosing the right diAlysis Modality in clinical PractIce: hemOdiafiltratioN or hemodialysis (CHAMPION)  We describe the protocol for an observational causal study that aims to investigate the effect of haemodiafiltration as compared to haemodialysis on several outcomes. Analytical details are outlined. More here  Dialysis Methods\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Output",
+      "Academic publications",
+      "Dialysis"
+    ]
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "U-KREAT",
+    "section": "",
+    "text": "For inquiries about individual papers, please contact the corresponding author of the respective paper.\nInterested in collaborating? Please contact Robin Vernooij (R.W.M.Vernooij-2@umcutrecht.nl).\nThis website is maintained by Roemer Janse. Any notes on content can be communicated to R.J.Janse-5@umcutrecht.nl.\n\n\nDisclaimer:\n\nAttribution for the portrait placeholder image is Clipart Library\nLogo’s of institutions shown remain property of the respective institution.\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "d-journals.html",
+    "href": "d-journals.html",
+    "title": "Diabetes",
+    "section": "",
+    "text": "Last updated: [x]\n\n\n\n\n\n\n\n\n\n\n\n\nJournal\nAPC cost\nMembership discount\nCovered by UMCU\nAdditonal costs\nMax. word count\nMore\n\n\n\n\n\nInstitutions may have deals with publishers to waive the APC cost for individual institutional authors for a certain number of publications (see the Journal Browser). If that number (i.e. the cap) is reached before the end of the year, APC costs are no longer waived. Information on deals and caps for Dutch institutions is available here (Dutch).\n\n\n\n Back to top",
+    "crumbs": [
+      "Resources",
+      "Journals",
+      "Diabetes"
+    ]
+  },
+  {
     "objectID": "c-journals.html",
     "href": "c-journals.html",
     "title": "Cardiovascular",
@@ -201,61 +256,74 @@
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
+    "objectID": "aki-publications.html",
+    "href": "aki-publications.html",
+    "title": "Acute kidney injury",
+    "section": "",
+    "text": "Long-term risks of major adverse cardiovascular events after acute kidney injury: a systematic review and meta-analysis  By studying 54 studies that together comprised 1,261,090 individuals, we showed that the relative risk of cardiovascular events after acute kidney injury is severely elevated. Elevated risks remained across AKI stages and duration. More here  AKI\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Output",
+      "Academic publications",
+      "Acute kidney injury"
+    ]
+  },
+  {
+    "objectID": "e-journals.html",
+    "href": "e-journals.html",
+    "title": "Epidemiology",
+    "section": "",
+    "text": "Last updated: 2026-02-19\n\n\n\nJournal\nAPC cost\nMembership discount\nCovered by UMCU\nAdditonal costs\nMax. word count\nMore\n\n\n\n\nAm J Epidemiol\nUSD 5099\nSER (20%)\n100%\nUSD 95/page + taxes\n4000\nLink\n\n\nAnn Epidemiol\nUSD 3630\nNone\n100%\nNone\n3000\nLink\n\n\nEpidemiol\nUSD 4763\nNone\n100%\nUSD 65/page 5-7; USD 90/page 8+; USD 750 for first colour figure, USD 150/colour figure after\n4000\nLink\n\n\nEur J Epidemiol\nEUR 4590\nNone\n100%\nNone\nNone\nLink\n\n\nInt J Epidemiol\nGBP 3594\nIEA (15%)\n100%\nNone\n3000\nLink\n\n\nJ Clin Epidemiol\nUSD 4370\nNone\n100%\nNone\n3000\nLink\n\n\n\nInstitutions may have deals with publishers to waive the APC cost for individual institutional authors for a certain number of publications (see the Journal Browser). If that number (i.e. the cap) is reached before the end of the year, APC costs are no longer waived. Information on deals and caps for Dutch institutions is available here (Dutch).\n\n\n\n Back to top",
+    "crumbs": [
+      "Resources",
+      "Journals",
+      "Epidemiology"
+    ]
+  },
+  {
+    "objectID": "blog/posts/proefschrift_rjj/index.html",
+    "href": "blog/posts/proefschrift_rjj/index.html",
+    "title": "Het promotieonderzoek van Roemer",
+    "section": "",
+    "text": "Afgelopen januari heeft Roemer zijn proefschrift verdedigd. Hij deed zijn promotieonderzoek over medicatiegebruik bij mensen met een nierziekte. Daarnaast onderzocht hij of het mogelijk was uitkomsten te voorspellen bij mensen met een nierziekte. Bij het proefschrift hoort ook een samenvatting van zijn onderzoek in begrijpelijke taal. Roemer heeft dit lekenpraatje opgenomen zodat u het kunt terugkijken. Dat kan via Vimeo of hieronder:\n\n\nDe afbeelding van deze blogpost is beschikbaar gemaakt door het Mauritshuis, Den Haag\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blog/posts/welkom/index.html",
+    "href": "blog/posts/welkom/index.html",
+    "title": "De nier-data onderzoeksgroep van het UMC Utrecht",
+    "section": "",
+    "text": "Welkom op de blog van U-KREAT. Wij zijn de nier-data onderzoeksgroep van het UMC Utrecht. Leuk dat u meeleest.\nHier vindt u informatie over ons team en de projecten waar we mee bezig zijn. We begrijpen dat die Engelse informatie niet altijd makkelijk te begrijpen is, doordat het is geschreven voor andere onderzoekers. Daarom hebben we ook deze blog.\nOp deze blog delen wij interessante informatie in begrijpbaar Nederlands, zoals dit bericht. Dit soort berichten staan onder het kopje ‘In begrijpbare taal’.\n\n\n\n Terug naar boven"
+  },
+  {
+    "objectID": "blog/posts/welcome/index.html",
+    "href": "blog/posts/welcome/index.html",
+    "title": "The UMC Utrecht NE group: An introduction",
+    "section": "",
+    "text": "Welcome to the blog of the Utrecht Kidney Research & Epidemiological Analyses Team (U-KREAT) at the UMC Utrecht! Here, we will share interesting publications (both from our own group and from other researchers), give updates on conferences we attended, and share posts aimed at laymen (written in understandable Dutch).\nTo kick things off, today, we had our first get together at the Café Creatinine. Although our group has existed for a longer time, this was given shape in an informal manner. Today marks the first occurrence of our biweekly recurring meeting. These meetings will serve not only as a short moment to connect with each other, but also to discuss currently ongoing projects, discuss articles, give talks, host external speakers, etc.\n…\nTo finish off, I’ll append an R trick to each post (until I run out of tricks)\n\nThis post’s R-trick: multicursor\nDid you know you can activate a multicursor in R? This allows you to write the same code on multiple lines simultaneously. Great for if you are writing code in bulk! To activate it, simply hold the Alt/Option key and drag the cursor along the lines that you want the cursor to apply to. On some operating systems, you may need to press the Alt/Option key one more time to activate the cursor. Happy bulk-writing!\nAn example from Stackoverflow \n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
     "title": "U-KREAT",
     "section": "",
-    "text": "Hi! Welcome to the homepage of the Utrecht Kidney Research & Epidemiological Analyses Team (U-KREAT); the nephroepidemiology research group of the University Medical Center (UMC) Utrecht.\nOur team is diverse in its background and specialties, but all members share the same mission: improving clinical care and outcomes for individuals with chronic kidney disease, those on dialysis, and kidney transplant recipients, using epidemiological methods and big data.\nTo this end, we use advanced epidemiological and data scientific methods, applied to a wide range of large and granular data sources, including randomised controlled trials, cohort studies, electronic health records, and registries.\nWe are located at the UMC Utrecht. Our team is embedded in the Department of Nephrology and Hypertension and in Utrecht Patient Oriented Database (UPOD) of the Central Diagnostics Laboratory.\n\n\n\n\n\nUMC Utrecht\n\n\nThis collaboration gives us access both to direct clinical involvement and to the high-quality research infrastructure of UPOD.\nWant to know more? Check out our currently running projects and previous output.\n\n\n\n Back to top"
+    "text": "Thesis defence Cindy Porras\n\n\n\nPhD defence\n\n\n\n\n\n\n\n\n\nNov 17, 2026\n\n\nRobin W. M. Vernooij\n\n\n\n\n\n\n\n\n\n\n\n\nCoast to Coast challenge 2026\n\n\n\nTeam activity\n\n\n\n\n\n\n\n\n\nNov 9, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\n\n\n\n\n\n\n\nComing back from the ERA congress 2026\n\n\n\nConference\n\n\n\n\n\n\n\n\n\nJun 16, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\n\n\n\n\n\n\n\nGoing to the ERA congress 2026\n\n\n\nConference\n\nTalks\n\n\n\n\n\n\n\n\n\nMay 7, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\n\n\n\n\n\n\n\nHet promotieonderzoek van Roemer\n\n\n\nIn begrijpbare taal\n\n\n\n\n\n\n\n\n\nMar 31, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\n\n\n\n\n\n\n\nDe nier-data onderzoeksgroep van het UMC Utrecht\n\n\n\nIn begrijpbare taal\n\n\n\n\n\n\n\n\n\nJan 19, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\n\n\n\n\n\n\n\nThe UMC Utrecht NE group: An introduction\n\n\n\nNews\n\n\n\n\n\n\n\n\n\nJan 19, 2026\n\n\nRoemer J. Janse\n\n\n\n\n\nNo matching items\n Back to top"
   },
   {
-    "objectID": "blog/posts/era2026/index.html",
-    "href": "blog/posts/era2026/index.html",
-    "title": "Coming back from the ERA congress 2026",
+    "objectID": "other_media.html",
+    "href": "other_media.html",
+    "title": "Non-academic publications",
     "section": "",
-    "text": "Hullo again!\nA week ago, we wrapped up the 63rd European Renal Association congres in Glasgow. We look back at a succesful midweek in which we were able to connect with colleagues, held interesting discussions in regards to our research, and were visible from the main stage to the research zone.\nLooking back, we not only shared interesting insights from our work, but also were able to catch up in person with our collaborators and plant the seeds of promising new collaborations.\nAnd of course, we had a lovely caricature drawn: \nCheers!\nThe U-KREAT team\n…\n\nThis post’s R-trick: -&gt;\nOne of the basic operators of R is &lt;-, the object assignment operator. Although not best practice, you can also flexibly use -&gt; instead. This is sometimes helpful if you are working from the console instead of from a script, and want to quickly store some output. Instead of going to the start of the code (or pipeline) and appending the object operator there, you can just keep on writing:\ndata %&gt;% filter(!indicator) -&gt; dat_check\nHappy coding!\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "blog/posts/ctc2026/index.html",
-    "href": "blog/posts/ctc2026/index.html",
-    "title": "Coast to Coast challenge 2026",
-    "section": "",
-    "text": "For the past four years, the Dutch Kidney Foundation has organised the Coast-to-Coast challenge: a 24-hour challenge to cycle 500km from Zoutkamp (Groningen, north of the Netherlands) to Zoutelande (Zeeland, south of the Netherlands). Both settlements contain the word salt (Zout) which reflects the campaign’s goal: raise awareness about kidney disease while raising money for research.\nSome members of our team (Roemer, Ellis, Sanne, Robin) represented U-KREAT together with colleagues/friends (Mark, Tjeerd, Roland) in this effort by cycling the challenge in relay. Despite terrible weather conditions, with lots of rainfall, thunderstorms, and stormy headwinds, we made it through.\nBesides strengthening the bonds in our team, we appreciate everyone that contributed financially and otherwise to making this challenge happen and raising further awareness about kidney disease.\n\nUntil next time?\nThe U-KREAT team\n…\n\nThis post’s R-trick: (x)\nIf you have been working in R for a longer time, you have probably started writing your own functions. This is a great way to quickly repeat code snippets without having to copy-paste. Generally, functions are defined as objects (foo &lt;- function(){}), but in some cases, we would prefer shorthand.\nWhen we want to map a snippet of code to multiple instances of a vector/list (e.g. for-loops, lapply, apply, map), but do not want to create a specific function for that purpose, we can instead define that function anonymously: \\(x). The functionality (ha) is the same, it just saves us some time:\nlapply(c(1, 2, 3), \\(x) sqrt(x) + 1)\nHappy coding!\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "blog/posts/era2026_talks/index.html",
-    "href": "blog/posts/era2026_talks/index.html",
-    "title": "Going to the ERA congress 2026",
-    "section": "",
-    "text": "Hullo!\nGood news; U-KREAT is travelling by train and plane to attend the European Renal Association’s 63rd congress in Glasgow! We’ll not only be catching up with our colleagues, but also hosting several talks. Interested? Check us out in the Research Zone, at the Focussed Orals, and on the Main Stage. Below an overview of the planning:\n\n\n\n\n\n\n\n\n\n\n\n\nDay\nSession\nSession time\nExact time\nLocation\nSpeaker\nTopic\n\n\n\n\nAll days\ne-Posters\n08:00- 18:00\nNA\nResearch Zone\nEllis\nPractice variation in prescribing patterns of cardiorenal medication\n\n\nThursday, June 4th\nDialysis\n08:15- 09:45\n09:03- 09:09\nFocussed Oral Room 10\nSanne\nDoes high-dose hemodiafiltration improve nutritional status compared to high-flux hemodialysis? A post-hoc analysis of the CONVINCE randomized trial\n\n\nThursday, June 4th\nDialysis\n11:15- 12:45\n11:21- 11:27\nFocussed Oral Room 9\nSanne\nSurvival of Dutch patients on dialysis has improved slightly over time\n\n\nThursday, June 4th\nDialysis\n11:15- 12:45\n11:27- 11:33\nFocussed Oral Room 9\nRobin\nSystemic Exposure to Microplastics and Nanoplastics During Hemodialysis: Quantification and Clinical Implication\n\n\nThursday, June 4th\nDialysis\n11:15- 12:45\n12:21- 12:27\nFocussed Oral Room 9\nRoemer\nPredicting health-related quality of life after initiating dialysis: a prediction model development study\n\n\nThursday, June 4th\nAKI & Critical Care Nephrology\n14:45- 15:45\nTBD\nFocussed Oral Room 13\nDenise\nLong-term risk of major adverse cardiac events after acute kidney injury: A systematic review and meta-analysis\n\n\nFriday, June 5th\nAKI & Critical Care Nephrology\n08:15- 09:45\n08:33- 08:39\nFocussed Oral Room 13\nRoemer\nWhat can the patient expect? Development of a prediction model to predict multiple adverse kidney and cardiac outcomes after acute kidney injury\n\n\nFriday, June 5th\nFC14: Smart Dialysis: AI, Data Streams & Beating Intradialytic Hypotension\n08:15- 09:45\n08:57- 09:09\nCarron\nSanne\nCould improved tolerance to ultrafiltration explain the survival benefit of high-dose hemodiafiltration? A post-hoc analysis of the CONVINCE trial\n\n\nFriday, June 5th\nKidney Transplantation\n17:15- 18:15\n17:15- 17:21\nFocussed Oral Room 12\nRobin\nEstablishment of the Utrecht Transplant Cohort: A Dynamic Registry of Kidney Transplant Recipients\n\n\n\nWill we see you there?\nCheers!\nThe U-KREAT team\n…\n\nThis post’s R-trick: %&lt;&gt;%\nWhen programming within the Tidyverse, we often use the pipe operator (%&gt;%) that allows us to write efficient pipelines. To assign the output of that pipeline to some object, we often use the structure\ndata &lt;- data %&gt;% pipeline\n%&gt;% is defined in {magrittr} and imported by the Tidyverse. However, if we import {magrittr}, we also get access to %&lt;&gt;%. This is a useful pipe, as it summarises the above structure:\ndata %&lt;&gt;% pipeline\nIt’s a nice shorthand and looks cool. Happy coding!\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "blog/posts/defence_cindy/index.html",
-    "href": "blog/posts/defence_cindy/index.html",
-    "title": "Thesis defence Cindy Porras",
-    "section": "",
-    "text": "Some days at the office stand out more than others, and two weeks ago was definitely one of them. Cindy Porras defended her PhD thesis on the intersection of chronic kidney disease, peripheral arterial disease, and heart failure. The cardiorenal connection creates a loop where heart, blood vessels, and kidney diseases worsen each other through shared risks like hypertension and diabetes. Using real-world data, Cindy investigated how these conditions affect different patients, focusing specifically on sex differences, predictors of worse outcomes, and how patient health changes over time.\nSurviving, and thriving during the process, a PhD trajectory requires more than good science and sharp analytical skills, but also a healthy dose of dedication and perseverance. Cindy brought plenty of that to our daily work. It has been a privilege to supervise her research, and I look forward to seeing where she takes her career next.\nInterested in reading more? You can find her full thesis here\n\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Academic publications",
-    "section": "",
-    "text": "Haemodiafiltration, haemofiltration and haemodialysis for adults with kidney failure  We performed a Cochrane review to determine the benefits and harms of convective (HF, HDF, or AFB) versus diffusive (HD) dialysis modalities, or expanded HD (HDx), in preventing all-cause and cardiovascular death, cardiovascular morbidity, fatigue, and vascular access problems in adults with kidney failure. More here  Dialysis\n\n\n\nStudy protocol for a target trial emulation: CHoosing the right diAlysis Modality in clinical PractIce: hemOdiafiltratioN or hemodialysis (CHAMPION)  We describe the protocol for an observational causal study that aims to investigate the effect of haemodiafiltration as compared to haemodialysis on several outcomes. Analytical details are outlined. More here  Dialysis Methods\n\n\n\nWhy can’t epidemiology be automated (yet)? Perhaps it shouldn’t be  We respond to an article in the International Journal of Epidemiology to highlight the issues associated with Generative AI. More here  Methods\n\n\n\nLongitudinal Echocardiographic Parameters of Diastolic Dysfunction Are Influenced by Kidney Function: A Study in Routine Clinical Practice  We assessed the relationship between left ventricular diastolic dysfunction and chronic kidney disease over time. Lower kidney function was consistently associated with a more adverse diastolic echocardiographic phenotype, established at initial clinical assessment and without measurable further divergence. More here  CKM\n\n\n\nLong-term risks of major adverse cardiovascular events after acute kidney injury: a systematic review and meta-analysis  By studying 54 studies that together comprised 1,261,090 individuals, we showed that the relative risk of cardiovascular events after acute kidney injury is severely elevated. Elevated risks remained across AKI stages and duration. More here  AKI\n\n\n\nAssociations of residential environmental factors with kidney function in Dutch older adults  We investigated whether air pollution and how walkable a neighborhood is affects the kidney function of older adults in the Netherlands. The results were inconsistent and larger studies with a longer follow-up are needed before we can give a definitive answer. More here  CKD Eco\n\n\n\n\n\n\n Back to top",
+    "text": "These publications are either written by the U-KREAT team or written about work of the U-KREAT team\n\n\n\n\n\n\n\n\nLangetermijnsrisico’s van acute nierschade  Acute nierschade treft jaarlijks tienduizenden ziekenhuispatiënten in Nederland. Dit is zeer schadelijk voor het lichaam en kan mogelijk leiden tot onomkeerbare, chronische nierschade (CKD). Tot nu toe werd aangenomen dat een kortdurende AKI (&lt; 3 dagen) weinig blijvende gevolgen had, maar recent onderzoek vtoont aan dat zelfs kortdurende episodes van AKI het risico op CKD verhogen. Meer online\n\n\n\n\n\n\n Back to top",
     "crumbs": [
       "Output",
-      "Academic publications"
+      "Non-academic publications"
     ]
   },
   {
-    "objectID": "highlights.html",
-    "href": "highlights.html",
-    "title": "Highlights",
+    "objectID": "laymen.html",
+    "href": "laymen.html",
+    "title": "Voor niet-onderzoekers",
     "section": "",
-    "text": "Last updated on: 2026-09-15\nSince its formation in January 2026, the members of U-KREAT have published 6 papers directly related to U-KREAT. These are distributed across years and research lines as follows:\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Output",
-      "Highlights"
-    ]
+    "text": "Back to top"
   },
   {
     "objectID": "g-journals.html",
@@ -267,6 +335,18 @@
       "Resources",
       "Journals",
       "General"
+    ]
+  },
+  {
+    "objectID": "eco-publications.html",
+    "href": "eco-publications.html",
+    "title": "Green kidney care",
+    "section": "",
+    "text": "Associations of residential environmental factors with kidney function in Dutch older adults  We investigated whether air pollution and how walkable a neighborhood is affects the kidney function of older adults in the Netherlands. The results were inconsistent and larger studies with a longer follow-up are needed before we can give a definitive answer. More here  CKD Eco\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Output",
+      "Academic publications",
+      "Green kidney care"
     ]
   },
   {
