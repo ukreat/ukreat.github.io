@@ -109,6 +109,19 @@ title: "Meet the team"
 :::
 ::::
 
+:::: columns
+::: {.column width="20%"}
+![](images/headshots/edh.jpg){width=90%}
+:::
+
+::: {.column width="80%"}
+[**Emese Dorka Horváth**]{style="font-size: 120%;"}\
+[*ORCID: [*No ORCID*](https://orcid.org/)*]{style="font-size: 90%;"}
+
+[Dorka is a master student Drug Innovation specialising in epidemiology. She is working with us on cluster analyses for acute kidney injury as well as on making cluster analyses accessible to a broader demographic.]{style="font-size: 80%;"}
+:::
+::::
+
 ## Previous members
 :::: columns
 ::: {.column width="15%"}
